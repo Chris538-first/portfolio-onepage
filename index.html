@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Student, one page portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Salta al contenuto</a>
+
+  <!-- HEADER / NAV.... INTESTAZIONE -->
+  <!-- Crea la pagina con nav interna (ancore #home, #about, #projects, #contact) e landmark semantici. -->
+  <!-- <header> nav con logo e bottone menu (mobile) -->
+  <header>
+    <nav id="nav" class="navbar">
+      <div class="logo"></div>
+      <a href="#home" class="logo" aria-label="Vai alla sezione Home">Dev <span>Student</span></a>
+      <button id="menu-button" class="menu-btn" aria-label="Apri menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">Chi sono</a>
+        <a href="#projects">Progetti</a>
+        <a href="#contact">Contatti</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO -->
+    <!-- <section id="home"> Hero con H1 -->
+    <section id="home">
+      <h1 id="hero">Dev Student</h1>
+      <p>Visita ora la pagina e scopri il mondo della programmazione web!</p>
+      <a href="#projects" class="btn">Guarda i progetti</a>
+    </section>
+
+    <!-- ABOUT -->
+    <!-- <section id="about"> -->
+    <section id="about">
+      <h2>Chi sono</h2>
+      <p>
+        Ciao! Mi chiamo Christian Arpaia e sono uno studente del corso di Riverloop.<br>
+        Mi appassiona il web development e sono entusiasta di imparare nuove tecnologie e migliorare le mie
+        competenze.<br>
+        Se sei curioso di sapere come entrare nel mondo dello sviluppo web, sei nel posto giusto!<br>
+        Sotto puoi trovare i progetti e i corsi che sto seguendo.<br>
+
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <!-- Paragrafo bio <section id="projects" (ul - li)>  -->>
+    <section id="projects" class="projects" aria-labelledby="tit-projects">
+      <div class="container">
+        <h2 id="tit-projects">Guarda i progetti</h2>
+        <ul class="cards">
+          <li>
+            <article class="card">
+              <h3>CORSO HTML</h3>
+              <div class="card-media">
+                <img src="images/images.png" alt="Logo HTML5">
+              </div>
+              <p>La struttura di una pagina Web, serve a: </p>
+              <ul>
+                <li>Strutturare i contenuti di una pagina.</li>
+                <li>Definire il significato semantico dei contenuti.</li>
+                <li>Creare collegamenti tra pagine diverse.</li>
+                <li>Incorporare contenuti multimediali.</li>
+                <li>Creare moduli di input per raccogliere dati dall'utente</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Struttura</span>
+                <span class="tag">Semantica</span>
+                <span class="tag">Markup</span>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <h3>CORSO CSS</h3>
+              <div class="card-media">
+                <img src="images/CSS3_logo_and_wordmark.svg.png" alt="Logo CSS3">
+              </div>
+              <p>Stile e aspetto grafico alle pagine HTML:</p>
+              <ul>
+                <li>Cambiare colori, font e dimensioni del testo.</li>
+                <li>Creare layout responsive per dispositivi diversi.</li>
+                <li>Aggiungere effetti visivi e animazioni.</li>
+                <li>Utilizzare Flexbox e Grid per il design delle pagine.</li>
+                <li>Ottimizzare il design per l'accessibilità.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Stile</span>
+                <span class="tag">Responsive</span>
+                <span class="tag">Flexbox</span>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <h3>CORSO JAVASCRIPT</h3>
+              <div class="card-media">
+                <img src="images/unnamed.png" alt="Logo JavaScript">
+              </div>
+              <p>Per pagine dinamiche e interattive:</p>
+              <ul>
+                <li>Manipolare il DOM.</li>
+                <li>Gestire eventi come click e input.</li>
+                <li>Validare moduli e dati inseriti dagli utenti.</li>
+                <li>Creare animazioni e transizioni interattive.</li>
+                <li>Utilizzare librerie e framework (es. React).</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Interattività</span>
+                <span class="tag">Logica</span>
+                <span class="tag">Funzionalità</span>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <!-- <section id="contact"> Form: nome*, email*, messaggio -->
+    <section id="contact">
+      <h2>Contattami</h2>
+      <form id="contact-form">
+        <label>Nome*<input type="text" name="nome" required></label>
+        <label>Email*<input type="email" name="email" required></label>
+        <label>Messaggio <textarea name="messaggio" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Invia</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER - IN AGGIUNTA HO AVUTO L'IDEA DI METTERE I LOGHI AL POSTO DEL TESTO NEI CONTATTI-->
+  <footer>
+    <div class="container footer-container">
+
+      <p>Copyright <span id="year"></span> Esercizio di Christian Arpaia.</p>
+    </div>
+
+    <div class="footer-right footer-links">
+      <a href="mailto:chris.arpaia0@gmail.com">
+        <img src="images/Gmail-logo.webp" alt="Logo Gmail" class="gmail-logo"></a>
+      <a href="tel:+393888504950">
+        <img src="images/logo whatsapp 2.webp" alt="Logo WhatsApp" class="whatsapp-logo"></a>
+      <a href="https://www.linkedin.com/in/christian-arpaia-3b4b9824b/" target="_blank">
+        <img src="images/logo-linkedin.webp" alt="Logo LinkedIn" class="linkedin-logo"></a>
+      <a href="https://github.com/Chris538-first" target="_blank">
+        <img src="images/gitHub.png" alt="Logo GitHub" class="github-logo"></a>
+    </div>
+
+  </footer>
+
+
+  <script src="app.js"></script>
+
+
+</body>
+
+</html>
